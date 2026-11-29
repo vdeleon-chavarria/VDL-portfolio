@@ -247,6 +247,11 @@ This lab focuses on implementing Intermediate Representation (IR) lowering using
 
 For a complete architectural breakdown, structural component analysis, and sanitized code walkthroughs, view the **[CSE 141: Lab 4 - Low IR](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-141:-Lab-4-%E2%80%90-Low-IR)** wiki page.
 
+### 41. CSE 141 - Lab 5: Register Allocation
+This lab focuses on implementing register allocation using Python as part of the compiler construction process. The objective is to understand how compilers assign virtual registers to physical registers while managing limited hardware resources. The project builds upon Intermediate Representation (IR) by analyzing control flow, determining variable liveness, constructing interference graphs, and assigning registers through graph coloring. The program also handles register spilling when the number of available physical registers is insufficient. Through this exercise, I gained experience with control-flow analysis, dataflow algorithms, graph theory, register allocation, and target code generation.
+
+For a complete architectural breakdown, structural component analysis, and sanitized code walkthroughs, view the **[CSE 141: Lab 5 - Allocation](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-141:-Lab-5-%E2%80%90-Allocation)** wiki page.
+
 ---
 
 #### Key Technical Takeaways
@@ -357,6 +362,9 @@ For a complete architectural breakdown, structural component analysis, and sanit
   *   **AST Lowering:** Learned how high-level program structures are translated into lower-level instructions. - Featured Project 40
   *   **Intermediate Representation:** Gained experience working with simplified instruction formats and three-address code. - Featured Project 40
   *   **Compiler Architecture:** Developed a deeper understanding of the transition from syntax representations to executable intermediate instructions. - Featured Project 40
+  *   **Control-Flow Graphs:** Learned how instruction dependencies and branching paths are represented during compilation. - Featured Project 41
+  *   **Graph Coloring:** Applied greedy graph-coloring techniques to assign physical registers. - Featured Project 41
+  *   **Register Spilling:** Explored how compilers manage limited registers using additional storage locations. - Featured Project 41
 
 ---
 
