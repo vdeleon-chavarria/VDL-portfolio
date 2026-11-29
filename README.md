@@ -242,6 +242,11 @@ This lab focuses on developing a recursive descent parser for the Gee programmin
 
 For a complete architectural breakdown, structural component analysis, and sanitized code walkthroughs, view the **[CSE 141: Lab 3 - Gee Parser](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-141-%E2%80%90-Lab-3:-Gee-Parser)** wiki page.
 
+### 40. CSE 141 - Lab 4: Low IR
+This lab focuses on implementing Intermediate Representation (IR) lowering using Python as part of the compiler construction process. The objective is to understand how high-level programming language structures are translated into lower-level instructions for execution and further optimization. The project converts Abstract Syntax Tree (AST) representations into a simplified three-address Intermediate Representation (IR). The program processes expressions, variable assignments, conditional statements, loops, and function calls while preserving their original behavior. Through this exercise, I gained experience with compiler lowering, intermediate code generation, control-flow structures, recursive processing, and program interpretation.
+
+For a complete architectural breakdown, structural component analysis, and sanitized code walkthroughs, view the **[CSE 141: Lab 4 - Low IR](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-141:-Lab-4-%E2%80%90-Low-IR)** wiki page.
+
 ---
 
 #### Key Technical Takeaways
@@ -349,6 +354,9 @@ For a complete architectural breakdown, structural component analysis, and sanit
   *   **Regular Expressions:** Applied pattern matching to identify tokens and programming language elements. - Featured Project 39
   *   **Expression Parsing:** Explored arithmetic, relational, and logical expressions while maintaining operator precedence. - Featured Project 39
   *   **Object-Oriented Programming:** Used Python classes and inheritance to organize expressions and statements. - Featured Project 39
+  *   **AST Lowering:** Learned how high-level program structures are translated into lower-level instructions. - Featured Project 40
+  *   **Intermediate Representation:** Gained experience working with simplified instruction formats and three-address code. - Featured Project 40
+  *   **Compiler Architecture:** Developed a deeper understanding of the transition from syntax representations to executable intermediate instructions. - Featured Project 40
 
 ---
 
