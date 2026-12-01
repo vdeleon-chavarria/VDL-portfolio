@@ -262,6 +262,11 @@ This lab focuses on developing a robot safety controller using C++ and ROS 2 (Ro
 
 For a complete architectural breakdown, structural component analysis, and sanitized code walkthroughs, view the **[CSE 180: Lab 2 - Safedrive](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-180:-Lab-2-%E2%80%90-Safedrive)** wiki page.
 
+### 43. CSE 180 - Lab 3: GoToGoal Node
+This lab focuses on developing a Go-to-Goal robot navigation controller using C++ and ROS 2 (Robot Operating System). The objective is to understand how robots use odometry, coordinate transformations, and feedback control to navigate toward a target position. The project implements a Go-to-Goal node that receives robot position and orientation information, calculates a target location, and generates velocity commands to guide the robot toward its destination. The program adjusts linear and angular movement based on the robot's distance and direction relative to the goal. Through this exercise, I gained experience with ROS 2 communication, odometry processing, coordinate transformations, quaternion orientation, and autonomous robot navigation.
+
+For a complete architectural breakdown, structural component analysis, and sanitized code walkthroughs, view the **[CSE 180: Lab 3 - GoToGoal](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-180:-Lab-3-%E2%80%90-GoToGoal)** wiki page.
+
 ---
 
 #### Key Technical Takeaways
@@ -379,6 +384,10 @@ For a complete architectural breakdown, structural component analysis, and sanit
   *   **ROS 2 Message Types:** Practiced using `geometry_msgs::msg::Twist` to represent robot movement. - Featured Project 42
   *   **ROS 2 Execution:** Used message callbacks, periodic execution, and node spinning to manage communication. - Featured Project 42
   *   **CMake & Package Management:** Gained experience configuring and building ROS 2 C++ packages using `ament_cmake`. - Featured Project 42
+  *   **Odometry Processing:** Learned how robots use position and orientation data to track movement. - Featured Project 43
+  *   **Coordinate Transformations:** Practiced converting positions between local and global reference frames. - Featured Project 43
+  *   **Quaternion Orientation:** Gained experience interpreting robot orientation using quaternion-to-yaw conversion. - Featured Project 43
+  *   **Goal Detection:** Learned how distance-based thresholds determine when a robot reaches its destination.* Autonomous Navigation: Developed a deeper understanding of how localization, coordinate transformations, and feedback control work together to guide robotic movement. - Featured Project 43
 
 ---
 
