@@ -42,6 +42,11 @@ This is a list of courses I have taken within UC Merced to help understand the i
 * **Term:** Spring 2026
 * **Course Description:** Explores basic concepts and techniques in compiler construction. Examines topics such as, lexical analysis, finite automata, parsing, context-sensitive analysis, intermediate representation, code shape analysis, code optimizations, code generation, and register allocation.
 
+### 6. CSE 180 - Introduction to Robotoics
+* **Professor:** Stefano Carpin
+* **Term:** Fall 2026
+* **Course Description:** Covers the basic of robotics focusing on the algorithmic side, rather than technology. Introduces basic computational techniques concerning spatial modeling, planning, and sensor processing. The course has a strong hands-on component. Implementation of different techniques in simulation will complement the theoretical lectures.
+
 ---
 ## Featured Projects
 
@@ -252,6 +257,11 @@ This lab focuses on implementing register allocation using Python as part of the
 
 For a complete architectural breakdown, structural component analysis, and sanitized code walkthroughs, view the **[CSE 141: Lab 5 - Allocation](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-141:-Lab-5-%E2%80%90-Allocation)** wiki page.
 
+### 42. CSE 180 - Lab 2: Safedrive Node
+This lab focuses on developing a robot safety controller using C++ and ROS 2 (Robot Operating System). The objective is to understand how ROS 2 nodes communicate through topics, process velocity commands, and enforce safety constraints during robot movement. The project implements a SafeDrive node that receives velocity commands, limits linear and angular speeds, and automatically stops the robot when commands are no longer received within a specified timeout. Through this exercise, I gained experience with ROS 2 communication, C++ programming, publisher-subscriber architecture, velocity control, and robot safety mechanisms.
+
+For a complete architectural breakdown, structural component analysis, and sanitized code walkthroughs, view the **[CSE 180: Lab 2 - Safedrive](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-180:-Lab-2-%E2%80%90-Safedrive)** wiki page.
+
 ---
 
 #### Key Technical Takeaways
@@ -365,6 +375,10 @@ For a complete architectural breakdown, structural component analysis, and sanit
   *   **Control-Flow Graphs:** Learned how instruction dependencies and branching paths are represented during compilation. - Featured Project 41
   *   **Graph Coloring:** Applied greedy graph-coloring techniques to assign physical registers. - Featured Project 41
   *   **Register Spilling:** Explored how compilers manage limited registers using additional storage locations. - Featured Project 41
+  *   **Publisher-Subscriber Architecture:** Learned how ROS 2 components communicate through topics and messages. - Featured Project 42
+  *   **ROS 2 Message Types:** Practiced using `geometry_msgs::msg::Twist` to represent robot movement. - Featured Project 42
+  *   **ROS 2 Execution:** Used message callbacks, periodic execution, and node spinning to manage communication. - Featured Project 42
+  *   **CMake & Package Management:** Gained experience configuring and building ROS 2 C++ packages using `ament_cmake`. - Featured Project 42
 
 ---
 
