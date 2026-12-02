@@ -267,6 +267,11 @@ This lab focuses on developing a Go-to-Goal robot navigation controller using C+
 
 For a complete architectural breakdown, structural component analysis, and sanitized code walkthroughs, view the **[CSE 180: Lab 3 - GoToGoal](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-180:-Lab-3-%E2%80%90-GoToGoal)** wiki page.
 
+### 44. CSE 180 - Lab 4: Patrol Node
+This lab focuses on developing an autonomous robot patrol controller using C++ and ROS 2 (Robot Operating System). The objective is to understand how robots navigate through multiple waypoints while detecting obstacles and adjusting movement for safe operation. The project builds upon the previous Go-to-Goal navigation controller by introducing a Patrol node that guides the robot through a sequence of four waypoints. The program uses odometry to track the robot's position, LiDAR sensor data to detect obstacles, and feedback control to generate movement commands. Through this exercise, I gained experience with ROS 2 communication, waypoint navigation, sensor integration, coordinate transformations, obstacle detection, and autonomous robotic control.
+
+For a complete architectural breakdown, structural component analysis, and sanitized code walkthroughs, view the **[CSE 180: Lab 4 - Patrol](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-180:-Lab-4-%E2%80%90-Patrol)** wiki page.
+
 ---
 
 #### Key Technical Takeaways
@@ -388,6 +393,10 @@ For a complete architectural breakdown, structural component analysis, and sanit
   *   **Coordinate Transformations:** Practiced converting positions between local and global reference frames. - Featured Project 43
   *   **Quaternion Orientation:** Gained experience interpreting robot orientation using quaternion-to-yaw conversion. - Featured Project 43
   *   **Goal Detection:** Learned how distance-based thresholds determine when a robot reaches its destination.* Autonomous Navigation: Developed a deeper understanding of how localization, coordinate transformations, and feedback control work together to guide robotic movement. - Featured Project 43
+  *   **Waypoint Management:** Practiced organizing navigation targets and maintaining sequential patrol behavior. - Featured Project 44
+  *   **Coordinate Transformations:** Applied trigonometric calculations to convert waypoint positions between reference frames. - Featured Project 44
+  *   **LiDAR Sensor Integration:** Learned how laser scan measurements provide information about nearby obstacles. - Featured Project 44
+  *   **Obstacle Detection:** Explored distance-based safety checks for pausing and resuming robot movement. - Featured Project 44
 
 ---
 
