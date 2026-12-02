@@ -272,6 +272,11 @@ This lab focuses on developing an autonomous robot patrol controller using C++ a
 
 For a complete architectural breakdown, structural component analysis, and sanitized code walkthroughs, view the **[CSE 180: Lab 4 - Patrol](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-180:-Lab-4-%E2%80%90-Patrol)** wiki page.
 
+### 45. CSE 180 - Lab 5: Scout Node
+This lab focuses on developing an autonomous robot scouting controller using C++ and ROS 2 (Robot Operating System). The objective is to understand how robots use LiDAR sensor data, coordinate transformations, and feedback control to detect objects and navigate toward target locations. The project implements a Scout node that detects the nearest object within a forward-facing scan region, approaches the object, and returns to its starting position. The program uses LiDAR measurements to identify targets, TF2 transformations to convert positions between coordinate frames, and velocity commands to control robot movement. Through this exercise, I gained experience with ROS 2 communication, sensor processing, coordinate transformations, state management, and autonomous robotic navigation.
+
+For a complete architectural breakdown, structural component analysis, and sanitized code walkthroughs, view the **[CSE 180: Lab 5 - Scout](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-180:-Lab-5-%E2%80%90-Scout)** wiki page.
+
 ---
 
 #### Key Technical Takeaways
@@ -397,6 +402,9 @@ For a complete architectural breakdown, structural component analysis, and sanit
   *   **Coordinate Transformations:** Applied trigonometric calculations to convert waypoint positions between reference frames. - Featured Project 44
   *   **LiDAR Sensor Integration:** Learned how laser scan measurements provide information about nearby obstacles. - Featured Project 44
   *   **Obstacle Detection:** Explored distance-based safety checks for pausing and resuming robot movement. - Featured Project 44
+  *   **TF2 Coordinate Transformations:** Gained experience converting positions between sensor, robot, and odometry reference frames. - Featured Project 45
+  *   **Feedback Control:** Applied proportional control concepts to adjust linear and angular robot movement. - Featured Project 45
+  *   **Finite-State Machines:** Learned how to organize robotic behavior into distinct navigation stages. - Featured Project 45
 
 ---
 
