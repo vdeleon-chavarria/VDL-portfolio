@@ -277,6 +277,11 @@ This lab focuses on developing an autonomous robot scouting controller using C++
 
 For a complete architectural breakdown, structural component analysis, and sanitized code walkthroughs, view the **[CSE 180: Lab 5 - Scout](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-180:-Lab-5-%E2%80%90-Scout)** wiki page.
 
+### 46. CSE 180 - Final Project: Search the warehouse
+This final project focuses on developing an autonomous warehouse search-and-rescue robot using C++, Python, ROS 2, Nav2, and YOLOv8. The objective is to understand how autonomous robots combine navigation, computer vision, depth sensing, and coordinate transformations to locate people within an unfamiliar environment. The project uses a simulated TurtleBot4 robot to navigate a warehouse, detect people through a pretrained neural network, and estimate their positions on a map. The system integrates RGB-D camera data, object detection, TF2 coordinate transformations, and Nav2 navigation to identify and report detected individuals. Through this exercise, I gained experience with autonomous robotics, computer vision, sensor fusion, robot localization, path planning, and ROS 2 system integration.
+
+For a complete architectural breakdown, structural component analysis, and sanitized code walkthroughs, view the **[CSE 180: Final Project - Search](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-180:-Final-Project-%E2%80%90-Search)** wiki page.
+
 ---
 
 #### Key Technical Takeaways
@@ -405,6 +410,12 @@ For a complete architectural breakdown, structural component analysis, and sanit
   *   **TF2 Coordinate Transformations:** Gained experience converting positions between sensor, robot, and odometry reference frames. - Featured Project 45
   *   **Feedback Control:** Applied proportional control concepts to adjust linear and angular robot movement. - Featured Project 45
   *   **Finite-State Machines:** Learned how to organize robotic behavior into distinct navigation stages. - Featured Project 45
+  *   **Nav2 Framework:** Learned how to use navigation actions, localization, and path planning to guide robots through simulated environments. - Featured Project 46
+  *   **YOLOv8 Object Detection:** Gained experience integrating deep learning models with ROS 2 for person detection. - Featured Project 46
+  *   **RGB-D Sensor Fusion:** Learned how RGB images and depth measurements can be combined to estimate spatial positions. - Featured Project 46
+  *   **Sensor Synchronization:** Explored the importance of timestamps when combining detections, depth images, and robot transformations. - Featured Project 46
+  *   **Detection Clustering:** Learned how repeated observations can be grouped to avoid reporting the same individual multiple times. - Featured Project 46
+  *   **RViz Visualization:** Gained experience displaying detected objects and navigation information in a robotic visualization environment. - Featured Project 46
 
 ---
 
