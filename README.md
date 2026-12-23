@@ -47,6 +47,11 @@ This is a list of courses I have taken within UC Merced to help understand the i
 * **Term:** Fall 2026
 * **Course Description:** Covers the basic of robotics focusing on the algorithmic side, rather than technology. Introduces basic computational techniques concerning spatial modeling, planning, and sensor processing. The course has a strong hands-on component. Implementation of different techniques in simulation will complement the theoretical lectures.
 
+### 7. CSE 107 - Introduction to Digital Image Processing
+* **Professor:** Shawn Newsam
+* **Term:** Fall 2026
+* **Course Description:** Overview of digital image processing including visual perception, image formation, spatial transformations, image enhancement, color image representations and processing, edge detection, image segmentation, and morphological image processing.
+
 ---
 ## Featured Projects
 
@@ -282,6 +287,11 @@ This final project focuses on developing an autonomous warehouse search-and-resc
 
 For a complete architectural breakdown, structural component analysis, and sanitized code walkthroughs, view the **[CSE 180: Final Project - Search](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-180:-Final-Project-%E2%80%90-Search)** wiki page.
 
+### 47. CSE 107 - Lab 1: Simple Image Manipulation in Python
+This lab focuses on performing basic digital image processing operations using Python, NumPy, and Pillow (PIL). The objective is to understand how digital images are represented as pixel matrices and how mathematical operations can be applied to manipulate grayscale images. The project explores image rotation, grayscale conversion, pixel intensity analysis, image inversion, and gradient generation. The program processes image files, performs pixel-level calculations, and generates modified images for visual comparison. Through this exercise, I gained experience with Python programming, multidimensional arrays, image manipulation, numerical operations, and fundamental digital image processing techniques.
+
+For a complete architectural breakdown, structural component analysis, and sanitized code walkthroughs, view the **[CSE 107: Lab 1 - Image Manipulation](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-107:-Lab-1-%E2%80%90-Image-Manipulation)** wiki page.
+
 ---
 
 #### Key Technical Takeaways
@@ -416,6 +426,10 @@ For a complete architectural breakdown, structural component analysis, and sanit
   *   **Sensor Synchronization:** Explored the importance of timestamps when combining detections, depth images, and robot transformations. - Featured Project 46
   *   **Detection Clustering:** Learned how repeated observations can be grouped to avoid reporting the same individual multiple times. - Featured Project 46
   *   **RViz Visualization:** Gained experience displaying detected objects and navigation information in a robotic visualization environment. - Featured Project 46
+  *   **Pillow (PIL):** Practiced loading, converting, displaying, and saving digital images. - Featured Project 47
+  *   **Grayscale Images:** Learned how pixel intensity values represent brightness in grayscale images. - Featured Project 47
+  *   **Image Rotation & Inversion:** Explored matrix indexing techniques for rotating images while preserving pixel information and applied intensity transformations to generate grayscale negative images. - Featured Project 47
+  *   **Gradient Generation:** Learned how to create synthetic images with gradually changing pixel intensities. - Featured Project 47
 
 ---
 
