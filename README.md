@@ -292,6 +292,11 @@ This lab focuses on performing basic digital image processing operations using P
 
 For a complete architectural breakdown, structural component analysis, and sanitized code walkthroughs, view the **[CSE 107: Lab 1 - Image Manipulation](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-107:-Lab-1-%E2%80%90-Image-Manipulation)** wiki page.
 
+### 48. CSE 107 - Lab 2: Image Resizing
+This lab focuses on implementing digital image resizing using Python, NumPy, and Pillow (PIL). The objective is to understand how interpolation techniques estimate pixel values when increasing or decreasing image dimensions. The project explores nearest-neighbor and bilinear interpolation through image downsampling and upsampling experiments. The program resizes grayscale images, compares interpolation results, and evaluates image quality using Root Mean Square Error (RMSE). Through this exercise, I gained experience with image interpolation, pixel coordinate mapping, numerical calculations, and quantitative image analysis.
+
+For a complete architectural breakdown, structural component analysis, and sanitized code walkthroughs, view the **[CSE 107: Lab 2 - Resizing](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-107:-Lab-2-%E2%80%90-Resizing)** wiki page.
+
 ---
 
 #### Key Technical Takeaways
@@ -430,6 +435,10 @@ For a complete architectural breakdown, structural component analysis, and sanit
   *   **Grayscale Images:** Learned how pixel intensity values represent brightness in grayscale images. - Featured Project 47
   *   **Image Rotation & Inversion:** Explored matrix indexing techniques for rotating images while preserving pixel information and applied intensity transformations to generate grayscale negative images. - Featured Project 47
   *   **Gradient Generation:** Learned how to create synthetic images with gradually changing pixel intensities. - Featured Project 47
+  *   **Nearest-Neighbor Interpolation:** Learned how existing pixel values can be used to estimate resized image intensities. - Featured Project 48
+  *   **Bilinear Interpolation:** Practiced estimating pixel values using surrounding pixels to produce smoother images. -  Featured Project 48
+  *   **Downsampling & Upsampling:** Explored how changing image resolution affects visual quality and information preservation. - Featured Project 48
+  *   **RMSE Analysis:** Applied Root Mean Square Error to quantify differences between original and reconstructed images. - Featured Project 48
 
 ---
 
