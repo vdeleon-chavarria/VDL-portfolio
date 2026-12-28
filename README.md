@@ -52,6 +52,11 @@ This is a list of courses I have taken within UC Merced to help understand the i
 * **Term:** Fall 2026
 * **Course Description:** Overview of digital image processing including visual perception, image formation, spatial transformations, image enhancement, color image representations and processing, edge detection, image segmentation, and morphological image processing.
 
+### 8. CSE 120 - Software Engineering
+* **Professor:** Santosh Chandrasekhar
+* **Term:** Fall 2026
+* **Course Description:** Teams work on approved design projects or on software teams. Through these projects, students will practice design methodology and learn modern software engineering techniques to create reliable, efficient, reusable, and maintainable software systems using various design process models. Good standard project practices topics will be covered.
+
 ---
 ## Featured Projects
 
@@ -312,6 +317,17 @@ This lab focuses on implementing the Hough Transform using Python, NumPy, Pillow
 
 For a complete architectural breakdown, structural component analysis, and sanitized code walkthroughs, view the **[CSE 107: Lab 5 - Hough](http://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-107:-Lab-5-%E2%80%90-Hough)** wiki page.
 
+### 52. CSE 120 - DegreeDash
+This project focuses on developing DegreeDash, a full-stack academic degree planning and advising application using React, TypeScript, Bun, SQLite, HTML, and CSS. The objective is to simplify graduation planning by helping students and academic advisors organize course schedules, monitor degree requirements, and evaluate potential changes to graduation timelines.
+
+The application provides separate student and advisor interfaces with features including automated course planning, degree audits, course scheduling, what-if scenarios, transcript processing, and academic progress tracking. It also incorporates an AI-powered advising assistant, Ask Rufus, to provide course recommendations and guidance based on students' academic information.
+
+Developed collaboratively as part of a software engineering team at UC Merced, the project provided experience with full-stack development, UI/UX design, database integration, application testing, continuous integration and deployment (CI/CD), and Agile software development practices.
+
+The UC Merced School of Engineering (SoE) Advising Team needed a faster, more reliable way to build graduation plans for students across the School's five departments. Advisors spent 22 to 45 minutes assembling each plan by hand, and course changes took more than a week to reach student degree audits. To address this, the team developed a web application with student and advisor portals, featuring transcript upload, a prerequisite-aware plan engine, advisor-editable plans, student what-if scenarios, and advisor notes. The system generates a complete, prerequisite-safe plan in seconds.
+
+For a complete architectural breakdown, structural component analysis, and sanitized code walkthroughs, view the **[CSE 120: DegreeDash](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-120:-Software-Engineering-Capstone-Project-%E2%80%90-DegreeDash)** wiki page.
+
 ---
 
 #### Key Technical Takeaways
@@ -466,6 +482,15 @@ For a complete architectural breakdown, structural component analysis, and sanit
   *   **Accumulator Matrices:** Practiced using voting techniques to identify prominent geometric features. - Featured Project 51
   *   **Trigonometric Calculations:** Applied angle conversions and geometric relationships to image processing problems. - Featured Project 51
   *   **Synthetic Image Generation:** Created test images containing horizontal, vertical, diagonal, and randomly oriented lines. - Featured Project 51
+  *   **React & TypeScript:** Gained experience developing interactive, component-based interfaces using type-safe programming practices. - Featured Project 52
+  *   **UI/UX Design:** Practiced designing intuitive layouts, navigation systems, interactive controls, and application feedback states. - Featured Project 52
+  *   **Monorepo Architecture:** Learned how multiple applications can share reusable components, utilities, and dependencies. - Featured Project 52
+  *   **Database Integration:** Gained experience working with SQLite and backend APIs to manage persistent application data. - Featured Project 52
+  *   **REST API Development:** Strengthened my understanding of frontend-backend communication and application endpoints. - Featured Project 52
+  *   **AI Integration:** Gained experience incorporating an AI-powered advising assistant into an interactive academic planning interface. - Featured Project 52
+  *   **CI/CD Pipelines:** Worked with GitHub Actions to automate testing, linting, security checks, and release workflows. - Featured Project 52
+  *   **Code Quality:** Practiced using TypeScript type checking, linting, and automated validation to maintain software quality. - Featured Project 52
+  *   **Version Control:** Strengthened my experience with Git branching, Pull Requests, merge conflict resolution, and collaborative repository management. - Featured Project 52
 
 ---
 
