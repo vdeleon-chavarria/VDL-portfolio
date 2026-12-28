@@ -297,6 +297,11 @@ This lab focuses on implementing digital image resizing using Python, NumPy, and
 
 For a complete architectural breakdown, structural component analysis, and sanitized code walkthroughs, view the **[CSE 107: Lab 2 - Resizing](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-107:-Lab-2-%E2%80%90-Resizing)** wiki page.
 
+### 49. CSE 107 - Lab 3: Histogram Equalization
+This lab focuses on implementing histogram equalization using Python, NumPy, Pillow (PIL), and Matplotlib. The objective is to understand how grayscale image contrast can be enhanced by redistributing pixel intensity values through a cumulative histogram transformation. The project analyzes four grayscale image variations: dark, light, low-contrast, and high-contrast. The program computes normalized histograms, applies histogram equalization, generates transformation plots, and compares image statistics before and after processing. Through this exercise, I gained experience with digital image enhancement, histogram analysis, cumulative distributions, pixel transformations, and statistical image evaluation.
+
+For a complete architectural breakdown, structural component analysis, and sanitized code walkthroughs, view the **[CSE 107: Lab 3 - Histogram](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-107:-Lab-3-%E2%80%90-Histogram)** wiki page.
+
 ---
 
 #### Key Technical Takeaways
@@ -439,6 +444,10 @@ For a complete architectural breakdown, structural component analysis, and sanit
   *   **Bilinear Interpolation:** Practiced estimating pixel values using surrounding pixels to produce smoother images. -  Featured Project 48
   *   **Downsampling & Upsampling:** Explored how changing image resolution affects visual quality and information preservation. - Featured Project 48
   *   **RMSE Analysis:** Applied Root Mean Square Error to quantify differences between original and reconstructed images. - Featured Project 48
+  *   **Histogram Equalization:** Learned how cumulative histogram transformations can redistribute pixel intensities. - Featured Project 49
+  *   **Normalized Histograms:** Practiced calculating and interpreting pixel intensity probability distributions. - Featured Project 49
+  *   **Cumulative Distribution Functions:** Explored how cumulative probabilities are used to construct image transformation functions. - Featured Project 49
+  *   **Matplotlib Visualization:** Used bar charts and line plots to visualize histogram distributions and equalization transformations. - Featured Project 49
 
 ---
 
