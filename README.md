@@ -302,6 +302,11 @@ This lab focuses on implementing histogram equalization using Python, NumPy, Pil
 
 For a complete architectural breakdown, structural component analysis, and sanitized code walkthroughs, view the **[CSE 107: Lab 3 - Histogram](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-107:-Lab-3-%E2%80%90-Histogram)** wiki page.
 
+### 50. CSE 107 - Lab 4: Linear Spatial Filtering and Edge Detection
+This lab focuses on implementing linear spatial filtering and edge detection using Python, NumPy, Pillow (PIL), and OpenCV. The objective is to understand how digital images can be smoothed, enhanced, and analyzed using spatial filters and gradient-based edge detection techniques. The project explores image filtering with zero padding, impulse and averaging filters, Sobel gradient calculations, and binary edge detection. The program processes synthetic and grayscale images, evaluates different edge detection thresholds, and compares the results with the Canny edge detection algorithm. Through this exercise, I gained experience with spatial filtering, image gradients, convolution-style operations, thresholding, and digital image analysis.
+
+For a complete architectural breakdown, structural component analysis, and sanitized code walkthroughs, view the **[CSE 107: Lab 4 - Filtering Detection](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-107:-Lab-4-%E2%80%90-Filtering-Detection)** wiki page.
+
 ---
 
 #### Key Technical Takeaways
@@ -448,6 +453,10 @@ For a complete architectural breakdown, structural component analysis, and sanit
   *   **Normalized Histograms:** Practiced calculating and interpreting pixel intensity probability distributions. - Featured Project 49
   *   **Cumulative Distribution Functions:** Explored how cumulative probabilities are used to construct image transformation functions. - Featured Project 49
   *   **Matplotlib Visualization:** Used bar charts and line plots to visualize histogram distributions and equalization transformations. - Featured Project 49
+  *   **Linear Spatial Filtering:** Learned how filter masks modify grayscale pixel intensities based on neighboring pixels. - Featured Project 50
+  *   **Sobel Edge Detection:** Gained experience identifying image boundaries using horizontal and vertical intensity gradients. - Featured Project 50
+  *   **Binary Thresholding:** Explored how threshold values influence edge detection sensitivity and noise. - Featured Project 50
+  *   **Canny Edge Detection:** Compared custom Sobel-based edge detection with OpenCV's Canny algorithm. - Featured Project 50
 
 ---
 
