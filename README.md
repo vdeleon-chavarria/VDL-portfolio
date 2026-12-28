@@ -307,6 +307,11 @@ This lab focuses on implementing linear spatial filtering and edge detection usi
 
 For a complete architectural breakdown, structural component analysis, and sanitized code walkthroughs, view the **[CSE 107: Lab 4 - Filtering Detection](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-107:-Lab-4-%E2%80%90-Filtering-Detection)** wiki page.
 
+### 51. CSE 107 - Lab 5: Hough Transform
+This lab focuses on implementing the Hough Transform using Python, NumPy, Pillow (PIL), and OpenCV. The objective is to understand how straight lines can be detected in digital images by transforming edge pixels into a parameter space represented by an angle (θ) and distance (ρ). The project explores line detection using accumulator-based voting, geometric calculations, and edge processing. The program identifies horizontal, vertical, diagonal, and randomly generated lines before applying the algorithm to a real-world runway image. Through this exercise, I gained experience with the Hough Transform, parameter estimation, accumulator matrices, edge detection, and computer vision techniques.
+
+For a complete architectural breakdown, structural component analysis, and sanitized code walkthroughs, view the **[CSE 107: Lab 5 - Hough](http://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-107:-Lab-5-%E2%80%90-Hough)** wiki page.
+
 ---
 
 #### Key Technical Takeaways
@@ -457,6 +462,10 @@ For a complete architectural breakdown, structural component analysis, and sanit
   *   **Sobel Edge Detection:** Gained experience identifying image boundaries using horizontal and vertical intensity gradients. - Featured Project 50
   *   **Binary Thresholding:** Explored how threshold values influence edge detection sensitivity and noise. - Featured Project 50
   *   **Canny Edge Detection:** Compared custom Sobel-based edge detection with OpenCV's Canny algorithm. - Featured Project 50
+  *   **Hough Transform:** Learned how edge pixels can be represented in parameter space to identify straight lines. - Featured Project 51
+  *   **Accumulator Matrices:** Practiced using voting techniques to identify prominent geometric features. - Featured Project 51
+  *   **Trigonometric Calculations:** Applied angle conversions and geometric relationships to image processing problems. - Featured Project 51
+  *   **Synthetic Image Generation:** Created test images containing horizontal, vertical, diagonal, and randomly oriented lines. - Featured Project 51
 
 ---
 
